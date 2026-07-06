@@ -1,0 +1,3 @@
+source https://mycompany.jfrog.io/artifactory/api/nuget/nuget-local
+
+nuget InternalLib

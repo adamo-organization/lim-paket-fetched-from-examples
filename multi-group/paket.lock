@@ -1,0 +1,7 @@
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    Newtonsoft.Json (13.0.3)
+GROUP Build
+NUGET
+  remote: https://mycompany.jfrog.io/artifactory/api/nuget/build-tools
+    MyBuildTool (1.0.0)

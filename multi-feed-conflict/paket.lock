@@ -1,0 +1,7 @@
+NUGET
+  remote: https://api.nuget.org/v3/index.json
+    FSharp.Core (6.0.0)
+GROUP Build
+NUGET
+  remote: https://apiiro.jfrog.io/artifactory/api/nuget/nuget-local
+    FSharp.Core (6.0.0)

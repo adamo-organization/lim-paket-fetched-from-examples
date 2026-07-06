@@ -1,0 +1,7 @@
+source https://api.nuget.org/v3/index.json
+
+nuget Newtonsoft.Json
+
+group Build
+  source https://mycompany.jfrog.io/artifactory/api/nuget/build-tools
+  nuget MyBuildTool

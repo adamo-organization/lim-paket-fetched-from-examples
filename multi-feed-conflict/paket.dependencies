@@ -1,0 +1,7 @@
+source https://api.nuget.org/v3/index.json
+
+nuget FSharp.Core
+
+group Build
+  source https://apiiro.jfrog.io/artifactory/api/nuget/nuget-local
+  nuget FSharp.Core

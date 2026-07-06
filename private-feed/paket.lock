@@ -1,0 +1,3 @@
+NUGET
+  remote: https://mycompany.jfrog.io/artifactory/api/nuget/nuget-local
+    InternalLib (2.4.0)
